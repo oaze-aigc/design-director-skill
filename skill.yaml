@@ -1,0 +1,6 @@
+name: "design_director"
+title: "Design Director"
+description: "触发词「帮我做设计」。设计决策工作流：行业氛围→风格→配色→字体→布局→反模式自查，附自建精简配色/风格数据。"
+category: "Work and knowledge"
+include_in_prompt: true
+version: "0.1.0"
