@@ -38,3 +38,7 @@ cp -r design-director-skill ~/workspace/custom-skills/design_director
 ## License
 
 MIT
+
+## 相关 Skill
+
+> ⭐ 旗舰 Skill：[微信公众号全链路托管](https://github.com/oaze-aigc/wechat-official-account-ops-skill)（67 Star）——选题、写稿、配图、排版、定时草稿，发表前管理员扫码确认。
